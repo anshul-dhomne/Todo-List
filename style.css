@@ -1,0 +1,148 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.container {
+    max-width: 100%;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 64px;
+    font-style: bold;
+}
+
+/* Input section */
+
+.input-section {
+    max-width: 100%;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#itemName {
+    width: 582px;
+    height: 63px;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+#itemName::placeholder {
+    color: #000000;
+}
+
+#deadline::placeholder {
+    color: #000000;
+}
+
+#deadline {
+    width: 399px;
+    height: 63px;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+#priority {
+    width: 399px;
+    height: 63px;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+#addBtn {
+    width: 254px;
+    height: 63px;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+input,
+select {
+    box-sizing: border-box;
+}
+
+input,
+select::placeholder {
+    padding: 10px;
+    color: black;
+}
+
+select {
+    padding: 10px;
+}
+
+button {
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
+/* Task section */
+
+.task-section {
+    margin-top: 20px;
+}
+
+h3 {
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px 0;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.task-row {
+    display: grid;
+    grid-template-columns: 40px 430px 340px 330px;
+    /* index | name | date | priority */
+    align-items: center;
+}
+
+.task-row .col {
+    padding: 5px 10px;
+}
+
+.task.active {
+
+    background: black;
+    color: white;
+}
+
+.task.completed {
+    border: 2px solid #333;
+    background: #fff;
+    color: black;
+
+}
+
+.actions button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.actions button:hover {
+    color: red;
+}
