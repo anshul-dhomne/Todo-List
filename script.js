@@ -41,12 +41,12 @@ function renderTodos() {
         taskDiv.classList.add("task");
 
         // Icons
-        let deleteIcon = `<img src="trash 1.svg" alt="Delete" width="18" height="18">`;
-        let checkIcon = `<img src="check-circle 2.svg" alt="Complete" width="18" height="18">`;
+        let deleteIcon = `<img src="Asset/White Bin.svg" alt="Delete" width="18" height="18">`;
+        let checkIcon = `<img src="Asset/Checked.svg" alt="Complete" width="18" height="18">`;
 
         // If completed, change delete icon
         if (todo.completed) {
-            deleteIcon = `<img src="trash 1 copy.svg" alt="Delete Completed" width="18" height="18">`;
+            deleteIcon = `<img src="Asset/Black Bin.svg" alt="Delete Completed" width="18" height="18">`;
         }
 
         taskDiv.innerHTML = `
